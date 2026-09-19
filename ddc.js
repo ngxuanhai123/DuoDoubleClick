@@ -6,8 +6,8 @@
 // @author       You
 // @match        https://www.duolingo.com/*
 // @grant        none
-// @updateURL    https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/refs/heads/main/ddc.js
-// @downloadURL  https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/refs/heads/main/ddc.js
+// @updateURL    https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/main/ddc.js
+// @downloadURL  https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/main/ddc.js
 // ==/UserScript==
 
 (function () {
