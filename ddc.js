@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         Duolingo - Double Click = Enter
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  Bấm đúp chuột trái trên Duolingo để giả lập phím Enter (không gửi trùng hành động)
 // @author       You
 // @match        https://www.duolingo.com/*
+// @noframes
 // @grant        none
 // @updateURL    https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/main/ddc.js
 // @downloadURL  https://raw.githubusercontent.com/ngxuanhai123/DuoDoubleClick/main/ddc.js
